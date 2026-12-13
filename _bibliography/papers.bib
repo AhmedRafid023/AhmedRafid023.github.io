@@ -3,6 +3,51 @@
 
 @string{aps = {American Physical Society,}}
 
+@inproceedings{ahmed2027bantmedqa,
+    title = "{B}an{TM}ed{QA}: A Multimodal Benchmark for Open-Ended {B}angla Medical Question Answering",
+    author = "Ahmed, Rafid  and
+      Sayeedi, Md. Faiyaz Abdullah  and
+      Shifa, Fariha Anjum  and
+      Hossain, Mir Sazzat  and
+      Reshma, Faria Iffat  and
+      Sobhani, Mahbub E  and
+      Fahim, Md  and
+      Bhuiyan, Md Farhad Alam",
+    booktitle = "Proceedings of the 2027 Conference of the European Chapter of the Association for Computational Linguistics (EACL)",
+    year = "2027",
+    publisher = "Association for Computational Linguistics",
+    arxiv = "2611.39723",
+    pdf = "https://arxiv.org/pdf/2611.39723",
+    website = "https://huggingface.co/datasets/FaiyazAbdullah114708/BanTMedQA",
+    preview = "bantmedqa_preview.gif",
+    bibtex_show = {true},
+    selected = {true},
+    abbr = {EACL},
+    abstract = "Large Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially important in low-income countries like Bangladesh where doctor shortages and long waiting times make healthcare difficult to access. AI assistants could help by guiding patients before appointments, organizing symptom details, and answering health queries. However, most medical AI benchmarks still rely on textbook-style multiple-choice datasets, which do not reflect real-world scenarios in which patients describe symptoms informally. In Bangladesh, people often communicate using a mix of Bangla, English, and transliterated Bangla, frequently alongside medical images such as X-rays or reports. To address this gap, we introduce the first open-ended, multimodal medical QA dataset for the Bangla language ecosystem. Our dataset includes Standard Bangla, transliterated Bangla, English and image-based patient scenarios to better reflect real-world communication. Using this benchmark, we evaluate leading proprietary and open-source LLMs and identify where current models succeed and fail in realistic low-resource healthcare settings."
+}
+
+@article{liu2026robomopd,
+    title = "Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation",
+    author = "Liu, Xinxin  and
+      Dao, Anh  and
+      Bao, Wenrui  and
+      Ahmed, Rafid  and
+      Xu, Bingxin  and
+      Li, Ming  and
+      Chen, Chen  and
+      Shang, Yuzhang",
+    journal = "arXiv preprint arXiv:2611.30997",
+    month = nov,
+    year = "2026",
+    arxiv = "2611.30997",
+    pdf = "https://arxiv.org/pdf/2611.30997",
+    preview = "robomopd_preview.gif",
+    bibtex_show = {true},
+    selected = {true},
+    abbr = {arXiv},
+    abstract = "General-purpose robots have long been a central goal in robotics, and agentic robotics pursues this goal with planners (such as GPT-6 Astra and Claude Fable 5.2) that operate robots through tool calls. However, recent post-training methods train each open-weight planner for a single domain (e.g., tabletop manipulation or mobile kitchen tasks), requiring a separate specialist whenever robot embodiments and tools change, which prevents agentic robotics from reaching general-purpose control. To consolidate domain specialists into a single generalist planner, we propose Robo-MOPD, adapting multi-teacher on-policy distillation to agentic robotics. In Robo-MOPD, a single student planner runs tasks in simulation across domains while matching frozen specialists provide token-level supervision on the student's reasoning and tool calls. On LIBERO-PRO and RoboCasa365, a single 9B generalist (Robo-MOPD) reaches 72.9\% and 44.8\% (58.9\% average), surpassing both 9B specialists (56.9\%) as well as other consolidation baselines. Its gains are largest on long-horizon tasks, leading online RL by 13.0 percentage points on LIBERO-10. These results highlight Robo-MOPD as a practical path toward general-purpose robot planners."
+}
+
 @article{ahmed2026credleakbench,
     title = "{C}red{L}eak{B}ench: Evaluating Credential Leakage and Recovery in {LLM} Agents",
     author = "Ahmed, Rafid  and
@@ -13,13 +58,15 @@
     month = oct,
     year = "2026",
     arxiv = "2610.08871",
+    website = "https://ahmedrafid023.github.io/CredLeakBench-Page/",
+    preview = "credleakbench_preview.gif",
     bibtex_show = {true},
     selected = {true},
     abbr = {arXiv}
 }
 
 
-@inproceedings{jawad2026dialects,
+@article{jawad2026dialects,
     title = "5-{DIALECTS}-{BN}: Unmasking the Impact of Transliteration on {B}angla Dialectal {LLM}s",
     author = "Jawad, Md Mahir  and
       Jim, Galib Mahmud  and
@@ -27,14 +74,13 @@
       Hossain, Mir Sazzat  and
       Fahim, Md  and
       Bhuiyan, Md Farhad Alam",
-    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    journal = "arXiv preprint arXiv:2609.09964",
     month = sep,
     year = "2026",
-    publisher = "Association for Computational Linguistics",
     arxiv = "2609.09964",
     bibtex_show = {true},
     selected = {true},
-    abbr = {EMNLP}
+    abbr = {arXiv}
 }
 
 
@@ -59,6 +105,9 @@
     publisher = "Association for Computational Linguistics",
     url = "https://aclanthology.org/2026.findings-acl.1862/",
     pdf = "https://aclanthology.org/2026.findings-acl.1862.pdf",
+    website = "https://ahmedrafid023.github.io/med-vqa-page/",
+    code = "https://github.com/AhmedRafid023/med-vqa-LoRA",
+    preview = "banglamedvqa_preview.gif",
     pages = "37362--37378",
     ISBN = "979-8-89176-395-1",
     bibtex_show={true},
