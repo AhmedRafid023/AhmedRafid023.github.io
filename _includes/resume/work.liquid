@@ -4,7 +4,12 @@
     <li class="list-group-item cv-card">
       <div class="cv-card-logo">
         {% if content.logo and content.logo != '' %}
-          <img src="{{ content.logo | relative_url }}" alt="{{ content.name }}" loading="lazy" onerror="this.closest('.cv-card-logo').style.display='none'" />
+          <img
+            src="{{ content.logo | relative_url }}"
+            alt="{{ content.name }}"
+            loading="lazy"
+            onerror="this.closest('.cv-card-logo').style.display='none'"
+          >
         {% endif %}
       </div>
       <div class="cv-card-body">
@@ -18,13 +23,18 @@
               {% endif %}
             </h6>
             <div class="cv-card-org">
-              {{ content.name }}{% if content.location and content.location != '' %} · {{ content.location }}{% endif %}
+              {{ content.name -}}
+              {%- if content.location and content.location != '' %} · {{ content.location }}{% endif %}
             </div>
           </div>
           {% assign sd = content.startDate %}
           {% if sd contains '-' %}{% assign sd = sd | date: '%b %Y' %}{% endif %}
           {% assign ed = content.endDate %}
-          {% if ed == blank or ed == '-' or ed == 'Present' %}{% assign ed = 'Present' %}{% elsif ed contains '-' %}{% assign ed = ed | date: '%b %Y' %}{% endif %}
+          {% if ed == blank or ed == '-' or ed == 'Present' -%}
+            {%- assign ed = 'Present' -%}
+          {%- elsif ed contains '-' -%}
+            {%- assign ed = ed | date: '%b %Y' -%}
+          {%- endif %}
           <div class="cv-card-date">{{ sd }} – {{ ed }}</div>
         </div>
 
